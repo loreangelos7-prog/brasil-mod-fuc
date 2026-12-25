@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "C",
+    "S"
+  ],
+  "key": {
+    "C": "brasil:chama_boitata",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "brasil:espada_boitata",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSC"
+  ],
+  "key": {
+    "C": "minecraft:cocoa_beans",
+    "S": "minecraft:sugar"
+  },
+  "result": {
+    "id": "brasil:brigadeiro",
+    "count": 4
+  }
+}

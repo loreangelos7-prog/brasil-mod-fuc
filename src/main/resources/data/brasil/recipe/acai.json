@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BSB",
+    " O "
+  ],
+  "key": {
+    "B": "minecraft:sweet_berries",
+    "S": "minecraft:sugar",
+    "O": "minecraft:bowl"
+  },
+  "result": {
+    "id": "brasil:acai",
+    "count": 1
+  }
+}

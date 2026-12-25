@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    " E "
+  ],
+  "key": {
+    "T": "minecraft:wheat",
+    "E": "minecraft:egg"
+  },
+  "result": {
+    "id": "brasil:pao_de_queijo",
+    "count": 4
+  }
+}

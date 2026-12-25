@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  C",
+    " S ",
+    "S  "
+  ],
+  "key": {
+    "C": "minecraft:flint",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "brasil:lanca_indigena",
+    "count": 1
+  }
+}

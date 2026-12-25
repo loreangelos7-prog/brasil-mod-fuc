@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "brasil",
+  "version": "0.1.0",
+  "name": "Brasil Encantado",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "br.mod.BrasilMod"
+    ],
+    "client": [
+      "br.mod.BrasilClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
